@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lab | Mental Playmaker Lab</title>
+  <meta name="description" content="Case studies, insights, and field notes from Mental Playmaker Lab including Military Strategy and Special Forces Mentality Coaching with Dricus Du Plessis.">
+  <link rel="icon" type="image/png" href="assets/images/favicon-dark.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="assets/images/favicon-light.png" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="assets/fonts/montserrat-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header site-header--light">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Mental Playmaker Lab Home">
+        <img src="assets/images/logo-dark.png" alt="Mental Playmaker Lab logo" class="brand-logo-img">
+        <span class="brand-text">
+          <span class="brand-title">Mental Playmaker</span>
+          <span class="brand-sub">Lab</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="protocols.html" class="nav-link">Protocols</a>
+        <a href="the-lab.html" class="nav-link is-active">The Lab</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" data-open-booking class="btn btn--yellow btn--sm">Book Free 15-Minute Call</button>
+        <button class="mobile-toggle" type="button" data-mobile-toggle aria-expanded="false" aria-label="Toggle Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-drawer" data-mobile-drawer aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="protocols.html" class="nav-link">Protocols</a>
+    <a href="the-lab.html" class="nav-link is-active">The Lab</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <button type="button" data-open-booking class="btn btn--yellow" style="margin-top: 1rem;">Book Free 15-Minute Call</button>
+  </nav>
+
+  <main>
+    <section class="page-hero page-hero--light">
+      <div class="container page-hero__inner">
+        <h1 class="page-hero__title">Field Notes, Case Studies &amp; Hybrid Learning.</h1>
+        <p class="page-hero__lead">Dispatches from the intersection of military strategy, Special Forces mentality, Clean Language, and championship-level performance.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="pill-tabs" data-reveal>
+          <button type="button" class="pill-tab is-active" data-lab-filter="all">All Articles</button>
+          <button type="button" class="pill-tab" data-lab-filter="leadership">Leadership &amp; Business</button>
+          <button type="button" class="pill-tab" data-lab-filter="sport">Sport</button>
+          <button type="button" class="pill-tab" data-lab-filter="perceptual">Perceptual Integrity</button>
+        </div>
+
+        <!-- Dynamically populated from assets/data/posts.json -->
+        <div class="cards-grid cards-grid--2" data-lab-grid data-reveal></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dynamic Article Reader Modal -->
+  <div id="article-reader-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      <span class="eyebrow" data-reader-meta></span>
+      <h2 id="reader-title" data-reader-title></h2>
+      <div data-reader-body></div>
+      <div class="hero__cta-row" style="margin-top: 1.5rem;">
+        <button type="button" data-open-booking class="btn btn--yellow">Book Discovery Call</button>
+        <a href="#" target="_blank" rel="noopener" class="btn btn--outline-dark" data-reader-video hidden>Watch YouTube Feature ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link" style="margin-bottom: 1rem;">
+            <img src="assets/images/logo-light.png" alt="Mental Playmaker Lab logo" class="brand-logo-img">
+            <span class="brand-text">
+              <span class="brand-title">Mental Playmaker</span>
+              <span class="brand-sub">Lab</span>
+            </span>
+          </a>
+          <p style="color: var(--ink-on-dark-muted); font-size: 0.9rem; max-width: 34ch;">Developing performance integrity under load for elite athletes, leaders, and high-demand environments.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="protocols.html">Protocols</a></li>
+            <li><a href="the-lab.html">The Lab</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="the-lab.html#dricus">Coaching Journey with “Still Knocks” Dricus Du Plessis</a></li>
+            <li><a href="#terms-modal" data-modal-open="terms-modal">Terms &amp; Conditions</a></li>
+            <li><span class="yoco-badge">YOCO Payments</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:info@mentalplaymakerlab.com">info@mentalplaymakerlab.com</a></li>
+            <li><a href="tel:+27734576037">+27 73 457 6037</a></li>
+            <li>Centurion, Gauteng · Online Worldwide</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Copyright © 2026 Mental Playmaker Lab. All rights reserved.</span>
+        <span>Online &amp; In-Person Coaching</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="terms-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="terms-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-modal-close aria-label="Close">✕</button>
+      <h2 id="terms-title">Terms &amp; Conditions</h2>
+      <p>Mental Playmaker Lab provides performance integrity coaching, consultation, and structured protocols online and in person. All blueprint frameworks, methodologies, and materials are the intellectual property of Mental Playmaker Lab (2026).</p>
+    </div>
+  </div>
+
+  <div class="floating-actions">
+    <button type="button" class="scroll-top-btn" data-scroll-top aria-label="Scroll to top">↑</button>
+    <a href="https://wa.me/27734576037" target="_blank" rel="noopener" class="whatsapp-pill">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#25d366" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.12c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.13.08.73-.16 1.41z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
